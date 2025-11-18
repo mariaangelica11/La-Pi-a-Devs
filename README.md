@@ -1,2 +1,2 @@
-# La-Pi-a-Devs
+# La-Pina-Devs
 Proyecto Ingeniería del Software
